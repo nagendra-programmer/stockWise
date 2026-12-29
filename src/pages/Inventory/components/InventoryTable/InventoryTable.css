@@ -1,0 +1,167 @@
+
+/* Search and Filter */
+
+.inventory-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.inventory-toolbar input {
+    width: 450px;
+    max-width: 100%;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.inventory-toolbar select {
+    width: 200px;
+    padding: 11px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background-color: white;
+    color: #334155;
+    font-size: 14px;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .inventory-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .inventory-toolbar input,
+    .inventory-toolbar select {
+        width: 100%;
+        max-width: none;
+    }
+}
+
+/* Table */
+
+.inventory-table-container {
+    width: 100%;
+    max-height: 400px;
+    overflow: auto;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+.inventory-table {
+    width: 100%;
+    min-width: 1150px;
+    border-collapse: collapse;
+    color: #334155;
+    max-height: 400px;
+}
+
+.inventory-table th,
+.inventory-table td {
+    padding: 15px 14px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    white-space: nowrap;
+}
+
+.inventory-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #f8fafc;
+    color: #475569;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.inventory-table td {
+    font-size: 14px;
+}
+
+.inventory-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.inventory-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* Product Details */
+
+.inventory-product-name {
+    font-weight: 600;
+    color: #172554 !important;
+}
+
+.inventory-sku {
+    color: #64748b !important;
+}
+
+.inventory-quantity {
+    font-weight: 600;
+}
+
+/* Stock Status */
+
+.inventory-status-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.inventory-status-badge.in-stock {
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+.inventory-status-badge.low-stock {
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.inventory-status-badge.out-of-stock {
+    background-color: #fee2e2;
+    color: #991b1b;
+}
+
+/* Empty State */
+
+.inventory-empty {
+    text-align: center !important;
+    padding: 35px !important;
+    color: #64748b !important;
+}
+
+/* Product Count */
+
+.inventory-count {
+    margin-top: 15px;
+    color: #64748b;
+    font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .inventory-toolbar {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .inventory-toolbar input,
+    .inventory-toolbar select {
+        width: 100%;
+        max-width: none;
+    }
+}

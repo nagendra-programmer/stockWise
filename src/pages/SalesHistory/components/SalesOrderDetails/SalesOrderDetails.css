@@ -1,0 +1,127 @@
+
+.sales-order-details-page {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.sales-order-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+}
+
+.sales-order-details-header h1 {
+    margin-bottom: 5px;
+    font-size: 24px;
+    color: #111827;
+}
+
+.sales-order-details-header p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.sales-order-details-header button {
+    padding: 10px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.sales-order-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.sales-order-info div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sales-order-info span {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.sales-order-info strong {
+    color: #111827;
+    font-size: 14px;
+}
+
+.sales-order-items-section {
+    padding: 24px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.sales-order-items-section h2 {
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.sales-order-items-wrapper {
+    width: 100%;
+    max-height: 300px;
+    overflow: auto;
+}
+
+.sales-order-items-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+.sales-order-items-table th,
+.sales-order-items-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.sales-order-items-table th {
+    background: #f9fafb;
+    color: #4b5563;
+    font-weight: 600;
+}
+
+.sales-order-product-details {
+    display: block;
+    margin-top: 5px;
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.sales-order-details-error {
+    padding: 12px;
+    color: #b91c1c;
+    background: #fee2e2;
+    border-radius: 6px;
+}
+
+@media (max-width: 900px) {
+    .sales-order-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .sales-order-details-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .sales-order-info {
+        grid-template-columns: 1fr;
+    }
+}

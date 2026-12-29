@@ -1,0 +1,30 @@
+
+.receive-quantity-input {
+    width: 85px;
+    padding: 8px;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.receive-products-section {
+    margin-top: 20px;
+}
+
+.receive-products-button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #15803d;
+    color: white;
+    cursor: pointer;
+}
+
+.receive-products-button:hover {
+    background-color: #166534;
+}
+
+.receive-products-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

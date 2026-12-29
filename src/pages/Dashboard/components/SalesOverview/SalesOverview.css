@@ -1,0 +1,40 @@
+
+.sales-overview-section {
+    margin-top: 30px;
+}
+
+.sales-overview-section h2 {
+    margin: 0 0 18px;
+    font-size: 20px;
+}
+
+.sales-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.sales-overview-card {
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.sales-overview-card p {
+    margin: 0 0 14px;
+    color: #666;
+    font-size: 14px;
+}
+
+.sales-overview-card h3 {
+    margin: 0;
+    font-size: 25px;
+    color: #222;
+}
+
+@media (max-width: 768px) {
+    .sales-overview-cards {
+        grid-template-columns: 1fr;
+    }
+}

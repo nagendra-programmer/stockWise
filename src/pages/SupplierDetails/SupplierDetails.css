@@ -1,0 +1,276 @@
+
+.supplier-details-page {
+    width: 100%;
+}
+
+.back-link {
+    display: inline-block;
+    color: #2563eb;
+    text-decoration: none;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+.supplier-details-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.supplier-details-header h1 {
+    margin: 0 0 6px;
+    font-size: 28px;
+}
+
+.supplier-details-header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.supplier-info-card,
+.supplier-products-card {
+    background-color: white;
+    padding: 24px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.supplier-info-card h2,
+.supplier-products-header h2 {
+    margin: 0 0 20px;
+    font-size: 19px;
+}
+
+.supplier-info-card p {
+    margin: 0 0 15px;
+    color: #475569;
+    line-height: 1.5;
+}
+
+.supplier-info-card p:last-child {
+    margin-bottom: 0;
+}
+
+.supplier-products-card {
+    margin-top: 25px;
+}
+
+.supplier-products-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.supplier-products-header h2 {
+    margin-bottom: 6px;
+}
+
+.supplier-products-header p {
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.add-offer-button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+.add-offer-button:hover {
+    background-color: #1d4ed8;
+}
+
+.add-offer-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.supplier-products-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.supplier-products-table {
+    width: 100%;
+    min-width: 900px;
+    border-collapse: collapse;
+}
+
+.supplier-products-table th,
+.supplier-products-table td {
+    padding: 13px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+.supplier-products-table th {
+    background-color: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+}
+
+.supplier-products-table td {
+    color: #334155;
+}
+
+.supplier-products-count {
+    margin: 15px 0 0;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.empty-message {
+    text-align: center !important;
+    padding: 25px !important;
+    color: #64748b !important;
+}
+
+.offer-actions {
+    display: flex;
+    gap: 8px;
+}
+
+.edit-offer-button,
+.remove-offer-button {
+    border: none;
+    padding: 7px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.edit-offer-button {
+    background-color: #e0e7ff;
+    color: #3730a3;
+}
+
+.remove-offer-button {
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.offer-form {
+    background-color: #f8fafc;
+    padding: 20px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.offer-form h3 {
+    margin: 0 0 18px;
+    font-size: 17px;
+}
+
+.offer-form-fields {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.offer-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.offer-form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: #475569;
+}
+
+.offer-form-group input,
+.offer-form-group select {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    background-color: white;
+}
+
+.offer-form-group small {
+    color: #64748b;
+    font-size: 13px;
+}
+
+.offer-form-actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.save-offer-button,
+.cancel-offer-button {
+    padding: 9px 16px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.save-offer-button {
+    background-color: #2563eb;
+    color: white;
+}
+
+.save-offer-button:hover {
+    background-color: #1d4ed8;
+}
+
+.cancel-offer-button {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.save-offer-button:disabled,
+.cancel-offer-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 800px) {
+    .offer-form-fields {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .supplier-details-header,
+    .supplier-products-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .supplier-details-header h1 {
+        font-size: 24px;
+    }
+
+    .supplier-info-card,
+    .supplier-products-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 550px) {
+    .offer-form-fields {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,31 @@
+
+.inventory-page {
+    width: 100%;
+}
+
+/* Header */
+
+.inventory-header {
+    margin-bottom: 25px;
+}
+
+.inventory-header h1 {
+    color: #172554;
+    margin-bottom: 8px;
+}
+
+.inventory-header p {
+    color: #64748b;
+}
+
+/* Messages */
+
+.inventory-error,
+.inventory-message {
+    margin-top: 20px;
+    color: #64748b;
+}
+
+.inventory-error {
+    color: #dc2626;
+}

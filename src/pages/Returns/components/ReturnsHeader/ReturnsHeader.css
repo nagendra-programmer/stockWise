@@ -1,0 +1,18 @@
+
+.returns-header {
+    display: flex;
+    align-items: center;
+}
+
+.returns-header h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.returns-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}

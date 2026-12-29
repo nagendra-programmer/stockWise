@@ -1,0 +1,60 @@
+.add-supplier-page {
+    width: 100%;
+}
+
+.add-supplier-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.add-supplier-header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.add-supplier-header p {
+    margin-top: 8px;
+    color: #64748b;
+}
+
+.supplier-form {
+    background: white;
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.supplier-form button {
+    padding: 12px 20px;
+    background: #3156a3;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}

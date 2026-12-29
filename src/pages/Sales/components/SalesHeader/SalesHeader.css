@@ -1,0 +1,19 @@
+.sales-header {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.sales-header h1 {
+    margin: 0 0 4px;
+    font-size: 24px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.sales-header p {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}

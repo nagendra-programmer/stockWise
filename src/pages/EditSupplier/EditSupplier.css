@@ -1,0 +1,20 @@
+.edit-supplier-page {
+    width: 100%;
+}
+
+.edit-supplier-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.edit-supplier-header h1 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.edit-supplier-header p {
+    margin-top: 8px;
+    color: #64748b;
+}

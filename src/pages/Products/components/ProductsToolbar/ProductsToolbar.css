@@ -1,0 +1,38 @@
+
+.products-toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.products-toolbar input {
+  width: 100%;
+  max-width: 450px;
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.products-toolbar select {
+  padding: 11px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background-color: white;
+  font-size: 14px;
+}
+
+@media (max-width: 700px) {
+  .products-toolbar {
+    flex-direction: column;
+  }
+
+  .products-toolbar input {
+    max-width: none;
+  }
+
+  .products-toolbar select {
+    width: 100%;
+  }
+}

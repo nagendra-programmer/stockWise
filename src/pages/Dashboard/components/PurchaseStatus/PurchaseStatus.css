@@ -1,0 +1,52 @@
+
+.purchase-status-section {
+    margin-top: 30px;
+}
+
+.purchase-status-section h2 {
+    margin: 0 0 18px;
+    font-size: 20px;
+}
+
+.purchase-status-cards {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.purchase-status-card {
+    padding: 18px;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.purchase-status-card p {
+    margin: 0 0 12px;
+    color: #666;
+    font-size: 14px;
+}
+
+.purchase-status-card h3 {
+    margin: 0;
+    font-size: 24px;
+    color: #222;
+}
+
+@media (max-width: 1000px) {
+    .purchase-status-cards {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .purchase-status-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 450px) {
+    .purchase-status-cards {
+        grid-template-columns: 1fr;
+    }
+}

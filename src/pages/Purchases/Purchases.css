@@ -1,0 +1,56 @@
+
+.purchases-page {
+    padding: 24px;
+    width: 100%;
+}
+
+.purchases-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+}
+
+.purchases-header h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+}
+
+.purchases-header p,
+.section-description {
+    margin: 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.purchase-search-card,
+.purchase-results-card {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.purchase-search-card h2,
+.purchase-results-card h2 {
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.purchase-error {
+    margin: 16px 0 0;
+    color: #dc2626;
+    font-size: 14px;
+}
+
+@media (max-width: 600px) {
+    .purchases-page {
+        padding: 16px;
+    }
+
+    .purchase-search-card,
+    .purchase-results-card {
+        padding: 16px;
+    }
+}

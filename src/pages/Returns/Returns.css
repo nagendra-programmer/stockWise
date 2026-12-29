@@ -1,0 +1,24 @@
+
+.returns-page {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.returns-error,
+.returns-success {
+    padding: 10px 16px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.returns-error {
+    color: #b91c1c;
+    background: #fee2e2;
+}
+
+.returns-success {
+    color: #166534;
+    background: #dcfce7;
+}

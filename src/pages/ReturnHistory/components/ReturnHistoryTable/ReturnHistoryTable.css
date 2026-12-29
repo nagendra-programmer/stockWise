@@ -1,0 +1,92 @@
+
+.returns-history-table-wrapper {
+    width: 100%;
+    max-height: 400px;
+    overflow: auto;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+/* Table */
+.returns-history-table {
+    width: 100%;
+    border-collapse: collapse;
+    white-space: nowrap;
+}
+
+/* Table Header and Cells */
+.returns-history-table th,
+.returns-history-table td {
+    padding: 16px 20px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+/* Header */
+.returns-history-table th {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: #f1f5f9;
+    color: #334155;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Table Rows */
+.returns-history-table td {
+    color: #475569;
+    font-size: 14px;
+}
+
+.returns-history-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.returns-history-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.returns-history-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+/* View Details Button */
+.returns-history-table button {
+    padding: 8px 14px;
+    border: none;
+    border-radius: 6px;
+    background-color: #1b41a9;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.returns-history-table button:hover {
+    background-color: #15358c;
+}
+
+.returns-history-table button:focus-visible {
+    outline: 2px solid #3b82f6;
+    outline-offset: 2px;
+}
+
+/* Empty State */
+.no-returns-message {
+    padding: 24px;
+    color: #64748b;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .returns-history-table th,
+    .returns-history-table td {
+        padding: 12px 14px;
+    }
+}

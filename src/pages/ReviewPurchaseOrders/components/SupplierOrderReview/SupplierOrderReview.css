@@ -1,0 +1,132 @@
+
+.supplier-order-review {
+    background-color: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.supplier-order-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.supplier-order-header h3 {
+    margin: 0 0 8px;
+    color: #1f2937;
+    font-size: 18px;
+}
+
+.supplier-order-header p {
+    margin: 4px 0;
+    color: #6b7280;
+    font-size: 14px;
+}
+
+.supplier-order-header span {
+    background-color: #eff6ff;
+    color: #2563eb;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.supplier-order-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.supplier-order-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 550px;
+}
+
+.supplier-order-table th,
+.supplier-order-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 14px;
+}
+
+.supplier-order-table th {
+    background-color: #f9fafb;
+    color: #6b7280;
+    font-weight: 600;
+}
+
+.supplier-order-table td {
+    color: #374151;
+}
+
+.supplier-order-table td:first-child strong,
+.supplier-order-table td:first-child span {
+    display: block;
+}
+
+.supplier-order-table td:first-child span {
+    margin-top: 5px;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+.supplier-order-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    margin-top: 20px;
+    padding-top: 16px;
+    border-top: 1px solid #e5e7eb;
+}
+
+.supplier-order-footer div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.supplier-order-footer span {
+    color: #6b7280;
+    font-size: 13px;
+}
+
+.supplier-order-footer strong {
+    color: #1f2937;
+    font-size: 14px;
+}
+
+.supplier-order-total {
+    text-align: right;
+}
+
+.supplier-order-total strong {
+    color: #15803d;
+    font-size: 18px;
+}
+
+@media (max-width: 600px) {
+    .supplier-order-review {
+        padding: 14px;
+    }
+
+    .supplier-order-header {
+        flex-direction: column;
+    }
+
+    .supplier-order-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .supplier-order-total {
+        text-align: left;
+    }
+}

@@ -1,0 +1,48 @@
+
+.dashboard-summary-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.summary-card {
+    padding: 20px;
+    background-color: #fff;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.summary-card-title {
+    margin: 0 0 14px;
+    color: #666;
+    font-size: 14px;
+}
+
+.summary-card h2 {
+    margin: 0 0 10px;
+    font-size: 28px;
+    color: #222;
+}
+
+.summary-card-description {
+    margin: 0;
+    color: #777;
+    font-size: 14px;
+}
+
+@media (max-width: 1000px) {
+    .dashboard-summary-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .dashboard-summary-cards {
+        grid-template-columns: 1fr;
+    }
+}
+.summary-card { border-radius: 13px; box-shadow: 0 4px 16px rgba(28, 48, 82, .035); }
+.summary-card-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.summary-card-title { margin-bottom: 12px; color: #64748b; font-weight: 600; }
+.summary-card-icon { width: 37px; height: 37px; display: grid; place-items: center; margin-top: -5px; border-radius: 10px; background: #edf4ff; color: #3268ae; }
+.summary-card h2 { color: #172033; font-size: 29px; letter-spacing: -.7px; }
