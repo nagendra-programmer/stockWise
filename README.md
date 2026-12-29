@@ -259,8 +259,8 @@ Create a `.env` file in the project root:
 ```env
 VITE_API_BASE_URL=http://localhost:5000
 
-VITE_DEMO_EMAIL=demo@stockwise.app
-VITE_DEMO_PASSWORD=your_demo_account_password
+VITE_DEMO_EMAIL= nagendra@example.com
+VITE_DEMO_PASSWORD= test123
 ```
 
 Replace the example values with your actual configuration.
