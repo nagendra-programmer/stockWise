@@ -7,22 +7,27 @@ It provides an interactive dashboard for monitoring business activity and suppor
 
 ## Screenshots
 
-
 ### Dashboard
 
 ![Dashboard 1](screenshots/dashboard/dashboard_1.png)
+
+<details>
+<summary>View more dashboard screenshots</summary>
+
 ![Dashboard 2](screenshots/dashboard/dashboard_2.png)
 ![Dashboard 3](screenshots/dashboard/dashboard_3.png)
+
+</details>
 
 ### Product Management
 
 ![Products 1](screenshots/products/products_1.png)
-![Products 2](screenshots/products/products_2.png)
-![Add Product 1](screenshots/products/add_product_1.png)
 
 <details>
 <summary>View more product management screenshots</summary>
 
+![Products 2](screenshots/products/products_2.png)
+![Add Product 1](screenshots/products/add_product_1.png)
 ![Add Product 2](screenshots/products/add_product_2.png)
 ![Product Filters](screenshots/products/product_filters.png)
 ![Products Search](screenshots/products/products_search.png)
@@ -32,11 +37,11 @@ It provides an interactive dashboard for monitoring business activity and suppor
 ### Supplier Management
 
 ![Suppliers 1](screenshots/suppliers/suppliers_1.png)
-![Suppliers 2](screenshots/suppliers/suppliers_2.png)
 
 <details>
 <summary>View more supplier management screenshots</summary>
 
+![Suppliers 2](screenshots/suppliers/suppliers_2.png)
 ![Add Supplier](screenshots/suppliers/add_supplier.png)
 ![Add Supplier Product](screenshots/suppliers/add_supplier_product.png)
 ![Supplier Details 1](screenshots/suppliers/supplier_details_1.png)
@@ -49,13 +54,13 @@ It provides an interactive dashboard for monitoring business activity and suppor
 ### Purchase Management
 
 ![Purchase Orders](screenshots/purchases/purchase_orders.png)
-![Create Purchase Order](screenshots/purchases/create_purchase_order.png)
-![Purchase Products 1](screenshots/purchases/purchase_products_1.png)
-![Review Purchase Order](screenshots/purchases/review_purchase_order.png)
 
 <details>
 <summary>View more purchase management screenshots</summary>
 
+![Create Purchase Order](screenshots/purchases/create_purchase_order.png)
+![Purchase Products 1](screenshots/purchases/purchase_products_1.png)
+![Review Purchase Order](screenshots/purchases/review_purchase_order.png)
 ![Filter Purchase Orders](screenshots/purchases/filter_purchase_orders.png)
 ![Purchase Order Status and Details 1](screenshots/purchases/purchase_order_status_and_details_1.png)
 ![Purchase Order Status and Details 2](screenshots/purchases/purchase_order_status_and_details_2.png)
@@ -69,11 +74,11 @@ It provides an interactive dashboard for monitoring business activity and suppor
 ### Inventory Management
 
 ![Inventory Details 1](screenshots/inventory/inventory_details_1.png)
-![Inventory Details 2](screenshots/inventory/inventory_details_2.png)
 
 <details>
-<summary>View inventory search and filter screenshots</summary>
+<summary>View more inventory management screenshots</summary>
 
+![Inventory Details 2](screenshots/inventory/inventory_details_2.png)
 ![Filter Inventory](screenshots/inventory/filter_inventory.png)
 ![Search Inventory](screenshots/inventory/search_inventory.png)
 
@@ -82,12 +87,12 @@ It provides an interactive dashboard for monitoring business activity and suppor
 ### Sales Management
 
 ![Sales History](screenshots/sales/sales_history.png)
-![Sell Products 1](screenshots/sales/sell_prodcuts_1.png)
-![Sell Products 2](screenshots/sales/sell_products_2.png)
 
 <details>
 <summary>View more sales screenshots</summary>
 
+![Sell Products 1](screenshots/sales/sell_prodcuts_1.png)
+![Sell Products 2](screenshots/sales/sell_products_2.png)
 ![Add Products to Sell](screenshots/sales/add_products_to_sell.png)
 ![Sale Created Successfully](screenshots/sales/sale_created_successfully.png)
 ![Sale Details](screenshots/sales/sale_details.png)
@@ -97,15 +102,16 @@ It provides an interactive dashboard for monitoring business activity and suppor
 ### Sales Returns
 
 ![Find Sale Order to Return](screenshots/returns/find_sale_order_to_return.png)
-![Process Return](screenshots/returns/process_return.png)
 
 <details>
-<summary>View additional return screenshot</summary>
+<summary>View more sales return screenshots</summary>
 
+![Process Return](screenshots/returns/process_return.png)
 ![Find Sale Order to Return 2](screenshots/returns/find_sale_order_to_return_2.png)
 ![Product Returned Successfully](screenshots/returns/product_returned_successfully.png)
 
 </details>
+
 
 ## Features
 
