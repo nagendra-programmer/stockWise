@@ -204,10 +204,8 @@ stockwise/
 │   ├── middleware/
 │   ├── routes/
 │   ├── scripts/
-│   ├── .env
 │   ├── server.js
 │   └── package.json
-├── .env
 ├── .gitignore
 ├── package.json
 └── README.md
@@ -224,8 +222,8 @@ stockwise/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_GITHUB_REPOSITORY_URL>
-cd stockwise
+git clone https://github.com/nagendra-programmer/stockWise.git
+cd stockWise
 ```
 
 ### 2. Install frontend dependencies
@@ -341,7 +339,9 @@ Open the local URL displayed by Vite in your browser.
 
 ## Demo Account
 
-Demo credentials will be provided here for recruiters and reviewers.
+**Email:** nagendra@example.com
+
+**Password:** test123
 
 
 ## Security
